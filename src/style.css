@@ -1,0 +1,64 @@
+@import '@fontsource-variable/onest';
+@import '@fontsource-variable/oswald';
+@import '@fontsource/mr-dafoe/latin.css';
+:root{font:500 clamp(14px,1.04vw,21px) 'Onest Variable',Arial,sans-serif;color:#fff9f5;--accent:#ff486c;--pink:#ff4180;--aqua:#58ece3;--under:#0e101c;--glass:rgba(12,15,26,.88);--line:#ffffff25;--sub:#b6bbc9;--edge:clamp(26px,6.8vw,150px);--unit:min(1vw,1.77dvh);color-scheme:dark}
+*{box-sizing:border-box;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+body{margin:0;overflow:hidden;touch-action:none;background:#0f0e18}
+button,input,select{font:inherit;color:inherit}button{border:0;cursor:pointer;background:none;display:inline-flex;align-items:center;justify-content:center;padding:0;gap:.6em;transition:background .2s,color .2s,transform .2s,opacity .2s}
+button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+button:active{scale:.97}input{accent-color:var(--accent);user-select:text}svg{display:block;flex-shrink:0;vertical-align:middle}h1,h2,h3,h4,p{margin:0}
+#title,#art,.shade,#lights,#layer,#load,#game,#scene,#hud,#touch,#impact,#death{position:fixed;inset:0}
+#title{overflow:hidden;background:#0e0d1a}
+#art{background:url(/assets/costa.webp) center center/cover no-repeat;animation:breathe 25s ease-in-out infinite alternate}
+#lights{height:100%;width:100%;pointer-events:none}
+@keyframes breathe{to{transform:scale(1.037) translate(-.32%,.35%)}}
+.shade{background:linear-gradient(90deg,rgba(6,8,18,.51),rgba(7,9,19,.3) 28%,transparent 48%),linear-gradient(0deg,rgba(5,8,14,.78) 0%,transparent 18%),linear-gradient(180deg,rgba(3,4,14,.24),transparent 18%);pointer-events:none}
+#front{position:absolute;top:48%;left:var(--edge);transform:translateY(-50%);width:calc(29 * var(--unit));font-size:var(--unit)}
+h1{font-family:'Mr Dafoe',cursive;font-size:12.4em;font-weight:400;width:2.35em;height:1.6em;position:relative;line-height:1;transform:rotate(-9deg);margin:-.08em 0 .33em -.045em;filter:drop-shadow(2px 7px 15px #09071573);color:#fff7e9}
+h1 span{position:absolute;top:-.14em;left:-.04em;-webkit-text-stroke:.019em;letter-spacing:-.027em}
+h1 span+span{top:.435em;left:.59em;padding-right:.28em;color:#ff3877;background:linear-gradient(166deg,#ff9a73 10%,#ff416f 56%,#f92478 82%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;-webkit-text-stroke:#ff4571 .009em;filter:drop-shadow(0 .035em .07em #ed236638)}
+h1 svg{width:108%;position:absolute;top:.16em;left:-.12em;color:#ff3376;overflow:visible}
+#modes{position:relative;width:94%;display:grid;gap:.61em}
+#modes button{position:relative;justify-content:flex-start;gap:1.02em;padding:0 1.28em 0 1.42em;min-height:2.92em;font-size:1.46em;font-weight:630;letter-spacing:-.022em;isolation:isolate;text-shadow:0 1px 8px #0008}
+#modes button:before{content:"";position:absolute;inset:0;z-index:-1;transform:skew(-8deg);border-radius:.18em;background:linear-gradient(100deg,#202433a3,#15152454);border:1px solid #ffffff12;transition:all .18s}
+#modes button.selected:before{background:linear-gradient(106deg,#ff326e,#ff685c);box-shadow:0 .3em 1.35em #f32d672e;border-color:#ff938577}
+#modes button.selected{text-shadow:none}
+#modes button i svg{width:1.14em;height:1.14em}
+#modes b{margin-left:auto;visibility:hidden}
+#modes b svg{width:1em;height:1em;stroke-width:2.3}
+#modes button.selected b{visibility:visible}
+#tools,#player,#track,#wave,#keyhelp{display:flex;align-items:center}
+#tools{position:absolute;right:3.25vw;top:5vh;gap:.7rem}
+#tools button{background:#10101e63;width:2.75rem;aspect-ratio:1;border-radius:50%;border:1px solid #ffffff55;backdrop-filter:blur(14px)}
+#tools button:hover{background:#161522b0;border-color:#fff}
+#tools svg{width:1.22rem}
+#player,#keyhelp{position:absolute;bottom:5.6%;height:2.1rem}
+#player{right:3.5%;gap:1.3rem}
+#track{gap:.94rem;text-align:left}
+#track span{font-weight:650;font-size:.94rem;line-height:1.4}
+#track small{display:block;font-size:.79rem;font-weight:450;color:#ffffffbf}
+#next{padding:.45rem}
+#player button:hover{color:#ff809c}
+#wave{gap:3px;height:1.4rem}
+#wave i{display:block;height:90%;width:3px;border-radius:1px;background:#ff5375;animation:beat .66s ease-in-out alternate infinite}
+#wave i:nth-child(2){animation-delay:-.33s;height:65%}#wave i:nth-child(3){animation-delay:-.48s;height:100%}#wave i:nth-child(4){animation-delay:-.2s;height:72%}#wave i:nth-child(5){animation-delay:-.55s;height:52%}
+.off #wave i{animation-play-state:paused;opacity:.6}
+@keyframes beat{from{transform:scaleY(.25)}to{transform:scaleY(1.18)}}
+#keyhelp{left:var(--edge);gap:.37rem;color:#fffc;font-size:.85rem}
+kbd{font:600 .8rem 'Onest Variable',sans-serif;display:inline-flex;align-items:center;justify-content:center;min-width:1.69rem;height:1.66rem;padding:0 .42em;color:#fff;border-radius:.32em;border:1px solid #fff6;background:#fff1;box-shadow:0 1px 0 #fff4}
+#keyhelp kbd:nth-child(-n+2){font:normal 1rem sans-serif}
+#keyhelp kbd:nth-child(3){margin-left:1.45rem}
+#keyhelp kbd:nth-child(n+2){margin-right:.3rem}
+#load,#layer,#death{display:grid;place-items:center;background:rgba(7,9,18,.64);backdrop-filter:blur(12px);animation:fadein .2s ease-out both;z-index:6}
+#layer{touch-action:pan-y}
+#load{background:#070918bc;text-align:center;z-index:11}
+#load i{display:block;width:100%;height:3px;background:linear-gradient(90deg,#ffffff18 25%,var(--accent) 50%,#ffffff18 75%);background-size:205%;animation:bar 1.6s infinite linear}
+@keyframes bar{to{background-position:-200%}}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+#toast{position:fixed;bottom:13%;left:50%;transform:translateX(-50%);z-index:30;background:#151626f0;padding:.85em 1.6em;font-size:1rem;box-shadow:0 6px 28px #0003;border-left:3px solid var(--accent);text-align:center;max-width:90vw;border-radius:4px;pointer-events:none;animation:fadein .23s}
+h2{font:650 2.35rem/1.1 'Oswald Variable',sans-serif;text-transform:uppercase;margin:.45rem 0 1.45rem;letter-spacing:.01em}
+.tag{font-size:.76rem;font-weight:750;color:#ff7194;letter-spacing:.15em;text-transform:uppercase}
+@media (orientation:portrait){:root{--unit:min(2.35vw,1.29dvh);--edge:7vw}#art{background-position:69% 50%}.shade{background:linear-gradient(30deg,#050712ef 7%,#0b081953 68%,#100c1822)}#front{top:50%}#keyhelp{display:none}#tools{right:6vw;top:4.5vh}#player{right:8vw}#modes button:before{background:#101325a6}}
+@media (pointer:coarse),(max-height:520px){#keyhelp{display:none}#tools{font-size:12px}#tools button{width:2.3rem}}
+@media (max-height:490px){:root{font-size:12px}#modes button{font-size:1.75em}#modes{width:110%}#front{top:49%}}
+

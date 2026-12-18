@@ -1,0 +1,58 @@
+#cvLobby[hidden],#cvNetwork[hidden],#cvToast[hidden],#cvLobby [hidden]{display:none!important}
+#cvLobby,#cvNetwork,#cvToast{position:fixed;color:#fff;box-sizing:border-box;font-family:inherit;isolation:isolate;font-size:14px;line-height:1.4}
+#cvLobby{inset:0;display:grid;place-items:center;padding:12px;z-index:1010;background:linear-gradient(112deg,#100914bc,#100c1a69);backdrop-filter:blur(11px);user-select:none;touch-action:pan-y}
+#cvLobby *{box-sizing:border-box}
+#cvLobby section{position:relative;display:block;width:min(470px,100%);overflow:auto;max-height:calc(100dvh - 28px);padding:29px 32px 24px;border-radius:16px;border:1px solid #ffffff26;background:linear-gradient(134deg,#362039f7 0%,#181320f5 45%,#151620f7);box-shadow:0 18px 75px #13081d66;scrollbar-width:thin;scrollbar-color:#ffffff37 transparent}
+#cvLobby .cvHead{letter-spacing:.21em;font-weight:700;color:#ff8397;font-size:11px;margin-top:2px}
+#cvLobby h2{font-size:30px;line-height:1.15;color:white;text-transform:none;letter-spacing:-.04em;margin:6px 0 24px;font-weight:650}
+#cvLobby h2 b{color:#ff7790;letter-spacing:.035em;user-select:text}
+#cvLobby button,#cvLobby input,#cvLobby select{font:inherit;color:inherit;line-height:1.35;outline-offset:2px;border:1px solid #ffffff23;border-radius:9px;text-align:left;padding:11px 12px;background:#ffffff0c;letter-spacing:0;text-transform:none;cursor:pointer;transition:background .2s}
+#cvLobby button{text-align:center;font-weight:600}
+#cvLobby button:disabled{opacity:.62;cursor:default}
+#cvLobby button:hover:not(:disabled),#cvLobby button:focus-visible,#cvLobby button.chosen{background:#ffffff21;color:#fff}
+#cvLobby button:active{background:#ffffff30}
+#cvLobby button.cvClose{position:absolute;top:22px;right:24px;padding:0;border:0;border-radius:50%;color:#fffc;font-size:24px;line-height:1;display:grid;place-items:center;width:36px;height:36px}
+#cvLobby button.cvPrimary{background:#ff496e;border:0;color:white}
+#cvLobby button.cvPrimary:hover:not(:disabled),#cvLobby button.cvPrimary:focus-visible{background:#ff6383}
+#cvLobby #cvConnect{width:100%;padding:14px;font-size:16px}
+#cvLobby label{display:block;min-width:0;color:#d3c9d8;letter-spacing:.1em;text-transform:uppercase;font-size:10px;font-weight:700;margin-bottom:14px}
+#cvLobby input,#cvLobby select{font-size:15px;color:white;font-weight:500;width:100%;display:block;margin-top:6px;background:#100b1680;cursor:text;user-select:text;min-width:0}
+#cvLobby input:focus,#cvLobby select:focus{outline:1px solid #ff8ca0}
+#cvLobby select{cursor:pointer;color-scheme:dark}
+#cvLobby option{background:#181420}
+#cvLobby #cvCode{text-transform:uppercase;letter-spacing:.23em}
+#cvLobby .cvRow{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#cvLobby .cvLine,#cvLobby .cvTabs,#cvLobby .cvEntry{display:flex;align-items:center;justify-content:space-between;gap:8px}
+#cvLobby .cvTabs{margin:6px 0 18px;padding:4px;border-radius:11px;background:#0706116e}
+#cvLobby .cvTabs button,#cvLobby .cvLine button{flex:auto;border:0;font-size:13px;padding:11px 8px}
+#cvLobby .cvTabs button:not(.chosen){background:transparent;color:#c7bdcb}
+#cvLobby p{font-size:13px;color:#ccbfcd;margin:9px 0 14px;line-height:1.42}
+#cvLobby #cvHint{font-size:12px;margin:13px 0 0;text-align:center}
+#cvLobby #cvStatus{font-size:13px;color:#ff8da1;margin-bottom:14px}
+#cvLobby label.cvCheck{letter-spacing:0;text-transform:none;font-size:14px;display:flex;align-items:center;gap:10px;color:white;font-weight:500;cursor:pointer}
+#cvLobby .cvCheck input{width:18px;height:18px;margin:0;cursor:pointer;accent-color:#ff496e;appearance:auto}
+#cvLobby #cvToggle{flex:none}
+#cvLobby #cvRoster{height:clamp(94px,24dvh,225px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
+#cvLobby .cvEntry{padding:7px 4px;border-bottom:1px solid #fff1;font-size:13px}
+#cvLobby .cvEntry small{font-size:11px;color:#ccbfcd}
+#cvLobby .cvEntry button{font-size:11px;padding:5px 7px;margin-left:4px}
+#cvLobby .cvEntry strong{white-space:nowrap}
+#cvLobby .cvMessage{font-size:14px;padding:6px 0;overflow-wrap:anywhere}
+#cvLobby #cvSend{margin:12px 0}
+#cvLobby #cvSend input{margin:0;padding:10px}
+#cvLobby #cvSend button{padding-inline:13px}
+#cvNetwork,#cvToast{top:max(15px,env(safe-area-inset-top));left:50%;transform:translateX(-50%);display:flex;align-items:center;justify-content:center;background:#100915c9;backdrop-filter:blur(12px);padding:10px 15px;box-shadow:0 2px 12px #13081d1a;border-radius:10px;border:1px solid #fff2}
+#cvNetwork{cursor:pointer;font-size:12px;letter-spacing:.02em;white-space:nowrap;z-index:60;padding:7px 10px}
+#cvNetwork i{width:6px;height:6px;background:#67eecc;border-radius:50%;margin-right:8px}
+#cvNetwork span{font-weight:600;border:1px solid #fff5;border-radius:4px;padding:1px 6px;font-size:10px}
+#cvToast{top:65px;pointer-events:none;z-index:1020;text-align:center;max-width:min(480px,85vw);overflow-wrap:anywhere}
+@media(max-width:560px),(max-height:520px){
+  #cvLobby section{padding:21px 18px}
+  #cvLobby h2{font-size:25px;margin-bottom:17px}
+  #cvLobby button.cvClose{right:16px;top:16px}
+  #cvLobby .cvTabs button{padding:10px 4px;font-size:12px}
+  #cvLobby #cvToggle{font-size:11px}
+  #cvNetwork{top:68px;font-size:10px;padding:5px 7px}
+  #cvNetwork span{display:none}
+  #cvToast{top:105px;font-size:12px;width:max-content}
+}

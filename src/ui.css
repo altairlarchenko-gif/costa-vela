@@ -1,0 +1,18 @@
+.panel{position:relative;background:linear-gradient(135deg,#1e1e30f7,#0b0f1bfa);box-shadow:0 2rem 6rem #03040d66;border:1px solid var(--line);width:min(94vw,35rem);max-height:90dvh;border-radius:1.2rem;padding:2rem 2.2rem;overflow:auto;scrollbar-width:thin;touch-action:pan-y}
+.panel p{color:#d3d5e0;font-size:1rem;line-height:1.55;margin:1rem 0}
+#dismiss,.round{border-radius:50%;width:2.25rem;aspect-ratio:1;background:#fff1}
+#dismiss{position:absolute;right:1.5rem;top:1.5rem}
+#dismiss:hover,.round:hover{background:#fff3}
+.panel .row,.rowline{border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding:.77em 0;min-height:3rem}
+.panel select{border:none;border-radius:.5em;padding:.4em .7em;font-size:.9em;background:#292c3b;max-width:53%}
+.panel input[type=checkbox]{width:1.25rem;height:1.25rem;cursor:pointer}
+.panel input[type=range]{width:45%;touch-action:none}
+.bindings{font-size:.87rem;color:#dadbe3}.bindings strong{color:var(--aqua);white-space:nowrap}
+.primary,.secondary,.choice,.tabs button,.plain{padding:.88em 1em;font-weight:650;border-radius:.55rem;background:#ffffff0d;width:100%;margin-top:.55rem}
+.primary{background:linear-gradient(105deg,#ff336f,#ff6955);margin-top:1.2rem}
+.primary:hover{filter:brightness(1.15)}
+.secondary:hover,.choice:hover,.plain:hover,.tabs button:hover{background:#ffffff21}
+.tabs{display:flex;align-items:center;gap:.6rem;margin-bottom:.8rem}
+.tabs button{font-size:.93em;margin:0}
+.tabs button.on{background:#ff50722b;color:#ff7895}
+@media(max-height:540px){.panel{padding:1.25rem 2rem}}

@@ -1,0 +1,30 @@
+COSTA VELA — модели персонажей
+==============================
+
+actors.glb, actors-lite.glb
+
+Лицо, шея и руки взрослых персонажей построены на основе сетки
+MakeHuman HM08 и трёх морфов. Все четыре исходника опубликованы
+создателями с разрешением CC0 1.0 Universal в сентябре 2020 года.
+Сведения об авторах и лицензии приведены в заголовках исходников.
+
+Базовая сетка
+https://raw.githubusercontent.com/makehumancommunity/makehuman/master/makehuman/data/3dobjs/base.obj
+
+Морфы
+https://raw.githubusercontent.com/makehumancommunity/makehuman/master/makehuman/data/targets/macrodetails/caucasian-male-young.target
+https://raw.githubusercontent.com/makehumancommunity/makehuman/master/makehuman/data/targets/macrodetails/african-male-young.target
+https://raw.githubusercontent.com/makehumancommunity/makehuman/master/makehuman/data/targets/macrodetails/universal-male-young-maxmuscle-averageweight.target
+
+Original copyright (C) 2014 Manuel Bastioni (targets)
+Copyright (C) 2020 Data Collection AB, https://www.datacollection.se
+Copyright (C) 2020 Joel Palmius
+Copyright (C) 2020 Jonas Hauquier
+
+CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+Одежда, обувь, причёска, аксессуары, скелет, разметка весов,
+процедурная анимация, рисунки на ткани и игровые модели оружия
+созданы специально для Costa Vela. Сетки упакованы с помощью
+gltfpack и используют расширение EXT_meshopt_compression.
